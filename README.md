@@ -1,65 +1,45 @@
-# Nuxt 3 Toast Notifications
+# toasts
 
-A fully customizable toast notification system for Nuxt 3. This project includes a toast store, a toast component, and a demo component with buttons to trigger toasts.
+This template should help get you started developing with Vue 3 in Vite.
 
-<br />
+## Recommended IDE Setup
 
-## Features
+[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
 
-- Customizable positions: `top-left`, `top-right`, `bottom-left`, `bottom-right`.
-- Multiple themes: `dark`, `light`.
-- Auto-dismissal after a configurable duration.
-- Smooth animations.
+## Type Support for `.vue` Imports in TS
 
-<br />
+TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
 
-## Installation
+## Customize configuration
 
-1. Clone the repository:
-   ```bash
-   git clone git@github.com:Josquin2/toasts.git
-   ```
+See [Vite Configuration Reference](https://vite.dev/config/).
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
-<br />
+## Project Setup
 
-## Usage
-### 1. Import and Add the Toast Component
-Include the toast component in your app.vue or a global layout:
-  ```vue
-  <template>
-    <div>
-      <Toast />
-        <NuxtPage />
-      </div>
-  </template>
+```sh
+bun install
 ```
 
-### 2. Call the Toasts Store
-Use the toast store to trigger notifications from anywhere in your application:
-  ```js
-  import { useToastsStore } from "@/store/toasts";
+### Compile and Hot-Reload for Development
 
-  const toastsStore = useToastsStore();
-
-  toastsStore.toast("This is a message!", {
-    duration: 3000,
-    position: "top-right",
-    theme: "dark",
-  });
+```sh
+bun dev
 ```
 
+### Type-Check, Compile and Minify for Production
 
-<br />
+```sh
+bun run build
+```
 
-## Contributing
-Feel free to submit issues or pull requests. All contributions are welcome!
+### Run Unit Tests with [Vitest](https://vitest.dev/)
 
+```sh
+bun test:unit
+```
 
+### Lint with [ESLint](https://eslint.org/)
+
+```sh
+bun lint
+```
